@@ -71,13 +71,13 @@ class ProcessVariable:
 
         # bases spatiales (2D, avec coordonnées)
         self.db_ant = f"{self.path_spatial}/DataBase_{self.model}_{self.exp}_ant.db"
-        self.db_basin = f"{self.path_spatial}/{self.model}_{self.exp}_basin.db"
+        self.db_basin = f"{self.path_spatial}/{self.model}_{self.exp}_by_basin.db"
         self.db_significant = f"{self.path_spatial}/{self.model}_{self.exp}_basin_significant_points.db"
 
         # bases de séries temporelles
-        self.db_time_series = f"{self.path_time_series}/{self.model}_{self.exp}_time_series.db"
+        self.db_time_series = f"{self.path_time_series}/{self.model}_{self.exp}_time_series_ant.db"
         self.db_time_series_basin = f"{self.path_time_series}/{self.model}_{self.exp}_time_series_by_basin.db"
-        self.db_time_series_significant = f"{self.path_time_series}/{self.model}_{self.exp}_time_series_significant_points.db"
+        self.db_time_series_significant = f"{self.path_time_series}/{self.model}_{self.exp}_time_series_basin_significant_points.db"
 
         # base BedMachine : commune à tous les modèles, donc hors du dossier de la simulation
         self.db_bedmachine = f"{config.PATH_OUT}/BedMachine_basin.db"
