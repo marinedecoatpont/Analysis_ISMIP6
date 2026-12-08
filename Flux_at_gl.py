@@ -13,8 +13,8 @@ sys.path.append('/Users/lebescom/Documents/Code/GL_FLUX_update/Function')
 import Compute_GL_Flux_Functions as glflux
 importlib.reload(glflux)
 
-SAVE_PATH = '/Users/lebescom/Documents/Code/DATA/Ligroundf'
-DATA_PATH = '/Users/lebescom'
+SAVE_PATH = config.PATH_IF
+DATA_PATH = config.PATH_SIMU
 
 #---------------------------------- COMPUTATION OF ICE FLUX AT THE GROUNDING LINE  -----------------------------------------------
 #AUTHOR: Marine de Coaptont
@@ -81,7 +81,7 @@ for simu, nb_exp in simulation.items():
     for i, exp in enumerate(exp_list):
         path_nc = f'{SAVE_PATH}/ligroundf_{simu}_{exp}.nc'
         if os.path.exists(path_nc):
-            print(f'ligroundf_{simu}_{exp}_new.nc file already exist', flush=True)
+            print(f'ligroundf_{simu}_{exp}.nc file already exist', flush=True)
             continue
             
         else:
