@@ -51,7 +51,7 @@ MODELS = {
     "NCAR_CISM1"                  : 6,
     "NCAR_CISM2"                  : 10,
     "NORCE_CISM2-MAR364-ERA-t1"   : 6,
-    "PIK_PISM"                    : 6,
+    "PIK_PISM"                    : 8,
     "UCIJPL_ISSM"                 : 14,
     "UCM_Yelmo"                   : 14,
     "ULB_fETISh-KoriBU1"          : 14,

@@ -48,19 +48,24 @@ if TEST:
 
 else:
     simulation = {
-        'DC_ISSM' : 10 ,
-        'IGE_ElmerIce' : 6,
-        'ILTS_SICOPOLIS' : 14,
-        'LSCE_GRISLI2' : 14,
-        'NORCE_CISM2-MAR364-ERA-t1' : 6,
-        'PIK_PISM' : 10,
-        'UCM_Yelmo' : 14,
-        'ULB_fETISh-KoriBU2' : 14,
-        'UNN_Ua' : 30,
-        'UTAS_ElmerIce' : 10,
-        'VUB_AISMPALEO' : 10,
-        'VUW_PRISM1' : 10,
-        'VUW_PRISM2' : 10,
+        "DC_ISSM"                     : 6,
+        "IGE_ElmerIce"                : 6,
+        "ILTS_SICOPOLIS"              : 14,
+        "LSCE_GRISLI"                 : 14,
+        "LSCE_GRISLI2"                : 14,
+        "NCAR_CISM1"                  : 6,
+        "NCAR_CISM2"                  : 10,
+        "NORCE_CISM2-MAR364-ERA-t1"   : 6,
+        "PIK_PISM"                    : 8,
+        "UCIJPL_ISSM"                 : 14,
+        "UCM_Yelmo"                   : 14,
+        "ULB_fETISh-KoriBU1"          : 14,
+        "ULB_fETISh-KoriBU2"          : 14,
+        "UNN_Ua"                      : 30,
+        "UTAS_ElmerIce"               : 6,
+        "VUB_AISMPALEO"               : 10,
+        "VUW_PISM1"                   : 10,
+        "VUW_PISM2"                   : 10,
     }
 
 vuw = ['VUW_PRISM1', 'VUW_PRISM2']
