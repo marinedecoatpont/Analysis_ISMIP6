@@ -759,7 +759,7 @@ class ProcessVariable:
     def run_all(self):
         t_start = perf_counter()
         _section(f"Processing {self.model}_{self.exp}")
-        if os.path.exists(f'{config.PATH_IF}/ligroundf_AIS_{self.model}_{self.exp}.nc') and os.path.exists(f'{config.PATH_SIMU}/{self.model}/{self.exp}/orog_AIS_{self.model}_{self.exp}.nc'):
+        if do_i_run_it(self.model, self.exp):
             self._create_path()
             self._get_important_cell_for_BedMachine()
             self.get_gl_cell_antarctica()
